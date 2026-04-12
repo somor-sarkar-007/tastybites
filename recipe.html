@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলার রেসিপি - TastyBites</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> TastyBites
+            </a>
+
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">মেনু</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="recipe.html">রেসিপি</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">যোগাযোগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about us.html">আমাদের সম্পর্কে</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side Buttons and Icons -->
+                <div class="d-flex align-items-center flex-wrap">
+                    <!-- Search button with input field -->
+                    <div class="search-btn">
+                        <i class="fas fa-search me-2"></i>
+                        <input type="text" class="search-input" id="navbarSearchInput" placeholder="অর্ডার করুণ...">
+                    </div>
+
+                    <!-- Icons Section -->
+                    <div class="nav-icons">
+                        <!-- Heart Icon (Wishlist) -->
+                        <a href="favorite.html" class="icon-item">
+                            <i class="far fa-heart"></i>
+                            <span class="badge">5</span>
+                        </a>
+
+                        <!-- Cart Icon -->
+                        <a href="cart.html" class="icon-item">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">3</span>
+                        </a>
+
+                        <!-- User Icon -->
+                        <a href="singinsingup.html" class="icon-item">
+                            <div class="user-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Page Header with Background Image -->
+    <section class="page-header">
+        <div class="container">
+            <h1>বাংলার ঘরোয়া রেসিপি</h1>
+            <p>দাদি-ঠাকুমার হাতে বানানো খাবারের স্বাদ</p>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-4">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <h3>মাছ</h3>
+                        <p>২৩টি পদ</p>
+                    </div>
+                </div>
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <h3>মাংস</h3>
+                        <p>১৫টি পদ</p>
+                    </div>
+                </div>
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-carrot"></i>
+                        </div>
+                        <h3>তরকারি</h3>
+                        <p>১৮টি পদ</p>
+                    </div>
+                </div>
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-egg"></i>
+                        </div>
+                        <h3>ভর্তা</h3>
+                        <p>১২টি পদ</p>
+                    </div>
+                </div>
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-candy-cane"></i>
+                        </div>
+                        <h3>মিষ্টি</h3>
+                        <p>১৪টি পদ</p>
+                    </div>
+                </div>
+                <div class="col-4 col-md-2">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                        <h3>পিঠা</h3>
+                        <p>৯টি পদ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fish Section -->
+    <section class="py-4">
+        <div class="container">
+            <h2 class="section-title">মাছের পদ</h2>
+            <div class="row g-4">
+                <!-- ইলিশ ভাপা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="ইলিশ ভাপা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> ঢাকা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">সরষে ইলিশ ভাপা</h3>
+                            <p class="food-desc">পদ্মার ইলিশ, সরিষার বাটা, কাঁচা মরিচ - কলাপাতায় ভাপা</p>
+                            <div class="food-meta">
+                                <span class="price">₹৪৫০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- চিংড়ি মালাইকারি -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="চিংড়ি মালাইকারি">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> চট্টগ্রাম</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">চিংড়ি মালাইকারি</h3>
+                            <p class="food-desc">বাগদা চিংড়ি, নারকেল দুধ, ঘি, গরম মশলা</p>
+                            <div class="food-meta">
+                                <span class="price">₹৫৫০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- রুই মাছের কালিয়া -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="রুই মাছের কালিয়া">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> মুর্শিদাবাদ</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">রুই মাছের কালিয়া</h3>
+                            <p class="food-desc">রুই মাছ, টক দই, ঘি, গরম মশলা, জাফরান</p>
+                            <div class="food-meta">
+                                <span class="price">₹৪৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star-half-alt"></i> (৪.৮)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- কই মাছের ঝাল -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="কই মাছের ঝাল">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> খুলনা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">কই মাছের ঝাল</h3>
+                            <p class="food-desc">কই মাছ, আলু, পেঁয়াজ, কাঁচা মরিচ</p>
+                            <div class="food-meta">
+                                <span class="price">₹৩২০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৯)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meat Section -->
+    <section class="py-4">
+        <div class="container">
+            <h2 class="section-title">মাংসের পদ</h2>
+            <div class="row g-4">
+                <!-- খাসির রেজালা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="খাসির রেজালা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> ঢাকা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">খাসির রেজালা</h3>
+                            <p class="food-desc">খাসির মাংস, টক দই, নারকেল দুধ, নবাবী মশলা</p>
+                            <div class="food-meta">
+                                <span class="price">₹৬৫০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- খাসির কাচ্চি -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="খাসির কাচ্চি">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> পুরান ঢাকা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">খাসির কাচ্চি</h3>
+                            <p class="food-desc">খাসির মাংস, চাল, জাফরান, ঘি, বেরেস্তা</p>
+                            <div class="food-meta">
+                                <span class="price">₹৭২০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- মুরগির রোস্ট -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="মুরগির রোস্ট">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> ঢাকা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">মুরগির রোস্ট</h3>
+                            <p class="food-desc">মুরগি, টক দই, পোস্তদানা, ঘি, গরম মশলা</p>
+                            <div class="food-meta">
+                                <span class="price">₹৪৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৯)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- মুরগির ঝোল -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="মুরগির ঝোল">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> বরিশাল</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">মুরগির ঝোল</h3>
+                            <p class="food-desc">মুরগি, আলু, পেঁয়াজ, রসুন, আদা, মরিচ</p>
+                            <div class="food-meta">
+                                <span class="price">₹৩৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৮)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bhorta Section -->
+    <section class="py-4">
+        <div class="container">
+            <h2 class="section-title">ভর্তা</h2>
+            <div class="row g-4">
+                <!-- শুটকির ভর্তা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="শুটকির ভর্তা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> চাঁদপুর</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">শুটকির ভর্তা</h3>
+                            <p class="food-desc">লইট্টা শুটকি, পেঁয়াজ, কাঁচা মরিচ, সরিষার তেল</p>
+                            <div class="food-meta">
+                                <span class="price">₹২৫০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- বেগুন ভর্তা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="বেগুন ভর্তা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> যশোর</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">পোড়া বেগুন ভর্তা</h3>
+                            <p class="food-desc">বেগুন, পেঁয়াজ, কাঁচা মরিচ, ধনেপাতা</p>
+                            <div class="food-meta">
+                                <span class="price">₹১৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৯)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- আলু ভর্তা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="আলু ভর্তা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">আলু ভর্তা</h3>
+                            <p class="food-desc">আলু, পেঁয়াজ, কাঁচা মরিচ, সরিষার তেল</p>
+                            <div class="food-meta">
+                                <span class="price">₹১৪০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৮)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ধনেপাতার ভর্তা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="ধনেপাতার ভর্তা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> সিলেট</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">ধনেপাতার ভর্তা</h3>
+                            <p class="food-desc">ধনেপাতা, পেঁয়াজ, কাঁচা মরিচ, সরিষার তেল</p>
+                            <div class="food-meta">
+                                <span class="price">₹১৬০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৭)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dessert Section -->
+    <section class="py-4">
+        <div class="container">
+            <h2 class="section-title">মিষ্টি ও পিঠা</h2>
+            <div class="row g-4">
+                <!-- রসমালাই -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="রসমালাই">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> কুমিল্লা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">রসমালাই</h3>
+                            <p class="food-desc">ছানা, মালাই, দুধ, এলাচ, জাফরান</p>
+                            <div class="food-meta">
+                                <span class="price">₹৩২০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৫.০)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- গুলাব জামুন -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="গুলাব জামুন">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> ঢাকা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">গুলাব জামুন</h3>
+                            <p class="food-desc">খোয়া, ময়দা, চিনির সিরাপ, এলাচ</p>
+                            <div class="food-meta">
+                                <span class="price">₹২৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৯)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- পাটিসাপটা পিঠা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="পাটিসাপটা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> ময়মনসিংহ</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">পাটিসাপটা পিঠা</h3>
+                            <p class="food-desc">চালের গুঁড়া, নারকেল, গুড়, দুধ</p>
+                            <div class="food-meta">
+                                <span class="price">₹১৮০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৯)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ভাপা পিঠা -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card">
+                        <div class="food-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="ভাপা পিঠা">
+                            <span class="region-badge"><i class="fas fa-map-marker-alt"></i> নেত্রকোণা</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-name">ভাপা পিঠা</h3>
+                            <p class="food-desc">চালের গুঁড়া, খেজুরের গুড়, নারকেল</p>
+                            <div class="food-meta">
+                                <span class="price">₹১৬০</span>
+                                <span class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                    (৪.৮)</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- North Bengal Traditional Food Section -->
+    <section id="north-bengal-food" class="north-bengal-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="north-bengal-title">
+                        <i class="fas fa-landmark me-2" style="color: #FF8C42;"></i>
+                        রংপুর-দিনাজপুরের ঐতিহ্যবাহী খাবার
+                    </h2>
+                    <p class="north-bengal-subtitle">উত্তরবঙ্গের মাটির সোয়াদ, শত বছরের পুরনো রেসিপি</p>
+                </div>
+            </div>
+
+            <!-- Region Story -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="region-story-card">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=200&h=200&fit=crop"
+                                    alt="উত্তরবঙ্গ" class="region-avatar rounded-circle">
+                            </div>
+                            <div class="col-md-9">
+                                <h4 class="region-story-title">উত্তরবঙ্গের মাটির টান</h4>
+                                <p class="region-story-text">রংপুর-দিনাজপুর অঞ্চল তার মাটি ও মানুষের জন্য বিখ্যাত।
+                                    এখানকার খাবারে রয়েছে আলাদা একটি স্বাদ ও ঐতিহ্য। তিস্তা নদীর পাড়ের এই অঞ্চলের
+                                    মানুষ খাবারকে ভালোবাসে এবং তাদের প্রতিটি পদে ফুটে ওঠে ইতিহাসের গন্ধ। নিচে তুলে ধরা
+                                    হলো এই অঞ্চলের কিছু জনপ্রিয় ও ঐতিহ্যবাহী খাবার।</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Food Grid -->
+            <div class="row g-4">
+                <!-- Food 1 - কাবাব (রংপুরের বিখ্যাত) -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">ঐতিহ্যবাহী</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="রংপুরের কাবাব">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">রংপুরের কাবাব</h3>
+                            <p class="trad-desc">মাটির হাঁড়িতে রান্না করা বিশেষ মশলার কাবাব</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> ২০০+ বছরের ঐতিহ্য</span>
+                            </div>
+                            <span class="trad-price">₹৩২০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 2 - চালের রুটি (দিনাজপুর) -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">স্থানীয়</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="দিনাজপুরের চালের রুটি">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">চালের রুটি</h3>
+                            <p class="trad-desc">খেজুরের গুড় ও ঘি সহ পরিবেশন</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> কৃষকের প্রিয় খাবার</span>
+                            </div>
+                            <span class="trad-price">₹১৫০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 3 - মিষ্টি দই (দিনাজপুর) -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">বিখ্যাত</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="দিনাজপুরের মিষ্টি দই">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">মিষ্টি দই</h3>
+                            <p class="trad-desc">মাটির হাঁড়িতে জমানো দই</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> ১০০+ বছরের ঐতিহ্য</span>
+                            </div>
+                            <span class="trad-price">₹১৮০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 4 - ভাপা পিঠা (শীতের পিঠা) -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">শীতের পিঠা</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="ভাপা পিঠা">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">ভাপা পিঠা</h3>
+                            <p class="trad-desc">খেজুরের গুড় ও নারকেল দিয়ে তৈরি</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> পিঠা উৎসবের প্রধান</span>
+                            </div>
+                            <span class="trad-price">₹১২০ (৪ পিস)</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 5 - শুটকির ভর্তা (রংপুর) -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">ভর্তা</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="শুটকির ভর্তা">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">শুটকির ভর্তা</h3>
+                            <p class="trad-desc">লইট্টা শুটকি, পেঁয়াজ, কাঁচা মরিচ</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> চরের দাদির রেসিপি</span>
+                            </div>
+                            <span class="trad-price">₹২২০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 6 - খেজুরের গুড়ের পায়েস -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">মিষ্টি</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="খেজুরের গুড়ের পায়েস">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">খেজুরের গুড়ের পায়েস</h3>
+                            <p class="trad-desc">দিনাজপুরের খেজুরের গুড় দিয়ে তৈরি</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> শীতের রাতের খাবার</span>
+                            </div>
+                            <span class="trad-price">₹১৮০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 7 - সিদল ভর্তা -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">গ্রামীণ</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="সিদল ভর্তা">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">সিদল ভর্তা</h3>
+                            <p class="trad-desc">শুঁটকি ও সিদল দিয়ে তৈরি ঝাল ভর্তা</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> চরের চিরচেনা স্বাদ</span>
+                            </div>
+                            <span class="trad-price">₹২৫০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 8 - নকশি পিঠা -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">শিল্প</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="নকশি পিঠা">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">নকশি পিঠা</h3>
+                            <p class="trad-desc">হাতের নকশা করা চালের পিঠা</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> পল্লী বাংলার শিল্প</span>
+                            </div>
+                            <span class="trad-price">₹১৫০ (৪ পিস)</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 9 - শিং মাছের কালিয়া -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">মাছের পদ</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="শিং মাছের কালিয়া">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">শিং মাছের কালিয়া</h3>
+                            <p class="trad-desc">বিলের শিং মাছ দিয়ে মশলাদার কালিয়া</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> বিলের ঐতিহ্য</span>
+                            </div>
+                            <span class="trad-price">₹৪৫০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 10 - পাতলা খিচুড়ি -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">গ্রাম্য খাবার</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="পাতলা খিচুড়ি">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">পাতলা খিচুড়ি</h3>
+                            <p class="trad-desc">শুঁটকি ভর্তা সহ পরিবেশন</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> কৃষকের সকালের নাস্তা</span>
+                            </div>
+                            <span class="trad-price">₹১৮০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 11 - চিড়ার মোয়া -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">মিষ্টি</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> রংপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="চিড়ার মোয়া">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">চিড়ার মোয়া</h3>
+                            <p class="trad-desc">চিড়া, গুড় ও নারকেল দিয়ে তৈরি</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> পিঠা উৎসবের সঙ্গী</span>
+                            </div>
+                            <span class="trad-price">₹১০০ (৪ পিস)</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food 12 - দুধ চাল -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="traditional-card">
+                        <span class="trad-badge">পায়েস</span>
+                        <span class="region-tag"><i class="fas fa-map-marker-alt"></i> দিনাজপুর</span>
+                        <div class="trad-img">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&h=300&fit=crop"
+                                alt="দুধ চাল">
+                        </div>
+                        <div class="trad-content">
+                            <h3 class="trad-name">দুধ চাল</h3>
+                            <p class="trad-desc">দুধ, চাল ও গুড় দিয়ে তৈরি মিষ্টি খাবার</p>
+                            <div class="trad-meta">
+                                <span class="trad-origin"><i class="fas fa-history"></i> মাঙ্গলিক খাবার</span>
+                            </div>
+                            <span class="trad-price">₹১৬০</span>
+                            <button class="trad-order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="view-all-trad">
+                        আরও ঐতিহ্যবাহী খাবার দেখুন <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- North Bengal Section End -->
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top-btn" title="উপরে যান">
+        <i class="fas fa-arrow-up"></i>
+        <span class="btn-text">উপরে</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <p>&copy; ২০২৪ TastyBites. সমস্ত অধিকার সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

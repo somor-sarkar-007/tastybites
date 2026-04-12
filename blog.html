@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ব্লগ - TastyBites</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS (style.css) -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ===== Navbar Styles (from contact.html – adapted) ===== */
+        .navbar {
+            background-color: #fff;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            transition: all 0.3s ease;
+            width: 100%;
+            z-index: 1030;
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+        }
+
+        body {
+            padding-top: 85px !important;
+            margin: 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 28px;
+            color: #FF6B6B !important;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+     
+        }
+
+        .navbar-brand i {
+            color: #FF8E53;
+            margin-left: 8px;
+            font-size: 32px;
+        }
+
+        .navbar-toggler {
+            border: none;
+            color: #FF6B6B;
+            font-size: 24px;
+            padding: 4px 8px;
+            transition: 0.3s;
+            margin-right: 5px;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+            outline: none;
+        }
+
+        .navbar-toggler:hover {
+            color: #FF8E53;
+            transform: scale(1.1);
+        }
+
+        .navbar-nav {
+            align-items: center;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #2C3E50 !important;
+            margin: 0 12px;
+            position: relative;
+            transition: 0.3s;
+            font-size: 16px;
+            padding: 8px 0 !important;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #FF6B6B !important;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            transition: 0.3s;
+            border-radius: 10px;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 25px;
+        }
+
+        /* Navbar search container (replaces .search-btn from contact.html) */
+        .navbar-search {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border: none;
+            color: white;
+            padding: 5px 15px 5px 10px;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: 0.3s;
+            margin-left: 15px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .navbar-search:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        .navbar-search-input {
+            border: none;
+            background: transparent;
+            color: white;
+            font-size: 14px;
+            padding: 8px 0;
+            width: 130px;
+            outline: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .navbar-search-input::placeholder {
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 300;
+        }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-left: 20px;
+        }
+
+        .icon-item {
+            position: relative;
+            color: #2C3E50;
+            font-size: 22px;
+            transition: 0.3s;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-item:hover {
+            color: #FF6B6B;
+            transform: translateY(-2px);
+        }
+
+        .icon-item .badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #FF6B6B;
+            color: white;
+            border-radius: 50%;
+            padding: 3px 6px;
+            font-size: 11px;
+            font-weight: 600;
+            min-width: 18px;
+            text-align: center;
+            line-height: 1;
+        }
+
+        .user-icon {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .user-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Mobile responsive navbar */
+        @media (max-width: 991px) {
+            .navbar {
+                padding: 10px 0;
+            }
+
+            .navbar-brand {
+                font-size: 24px;
+                margin-right: 10px;
+            }
+
+            .navbar-brand i {
+                font-size: 28px;
+            }
+
+            .navbar-collapse {
+                background: white;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                margin-top: 15px;
+                max-height: 80vh;
+                overflow-y: auto;
+            }
+
+            .navbar-nav {
+                padding: 0;
+                width: 100%;
+            }
+
+            .nav-item {
+                width: 100%;
+                text-align: center;
+            }
+
+            .nav-link {
+                margin: 8px 0;
+                display: inline-block;
+                padding: 10px 0 !important;
+            }
+
+            .nav-link::after {
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: 5px;
+            }
+
+            .nav-link:hover::after {
+                width: 40px;
+            }
+
+            .d-flex.align-items-center.flex-wrap {
+                flex-direction: column;
+                width: 100%;
+                gap: 15px;
+                margin-top: 15px;
+            }
+
+            .navbar-search {
+                margin: 0;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .navbar-search-input {
+                width: 100%;
+                max-width: 200px;
+            }
+
+            .nav-icons {
+                margin: 0;
+                justify-content: center;
+                width: 100%;
+                gap: 25px;
+            }
+
+            .icon-item {
+                font-size: 24px;
+            }
+
+            .icon-item .badge {
+                top: -5px;
+                right: -10px;
+            }
+
+            body {
+                padding-top: 75px !important;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-brand {
+                font-size: 22px;
+            }
+
+            .navbar-brand i {
+                font-size: 26px;
+            }
+
+            .navbar-collapse {
+                padding: 15px;
+            }
+
+            .navbar-search-input {
+                width: 100%;
+            }
+
+            .nav-icons {
+                gap: 20px;
+            }
+
+            .icon-item {
+                font-size: 22px;
+            }
+
+            .user-icon {
+                width: 32px;
+                height: 32px;
+                font-size: 14px;
+            }
+
+            body {
+                padding-top: 70px !important;
+            }
+        }
+
+        @media (max-width: 375px) {
+            .navbar-brand {
+                font-size: 20px;
+            }
+
+            .navbar-brand i {
+                font-size: 24px;
+                margin-right: 5px;
+            }
+
+            .navbar-search-input {
+                width: 100%;
+            }
+
+            .nav-icons {
+                gap: 15px;
+            }
+
+            .icon-item {
+                font-size: 20px;
+            }
+
+            .user-icon {
+                width: 30px;
+                height: 30px;
+            }
+
+            body {
+                padding-top: 65px !important;
+            }
+        }
+
+        .navbar-collapse {
+            transition: all 0.3s ease;
+        }
+
+        .d-flex.align-items-center {
+            gap: 10px;
+        }
+
+        @media (min-width: 992px) {
+            .d-flex.align-items-center {
+                margin-left: 20px;
+            }
+        }
+
+        /* ===== Blog Content Styles (unchanged from original blog.html) ===== */
+        .blog-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1495195134817-aeb325a55b65?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .blog-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .blog-header p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        .blog-card {
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 107, 107, 0.15);
+            border-color: #FF6B6B;
+        }
+
+        .blog-img {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .blog-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .blog-card:hover .blog-img img {
+            transform: scale(1.1);
+        }
+
+        .blog-category {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .blog-date {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            backdrop-filter: blur(5px);
+            z-index: 2;
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .blog-title a {
+            color: #2C3E50;
+            text-decoration: none;
+        }
+
+        .blog-title a:hover {
+            color: #FF6B6B;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .blog-meta i {
+            color: #FF6B6B;
+            margin-right: 5px;
+        }
+
+        .blog-excerpt {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .read-more {
+            color: #FF6B6B;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: #FF8E53;
+            transform: translateX(5px);
+        }
+
+        /* সাইডবার উইজেট (original) */
+        .sidebar-widget {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f0f0f0;
+        }
+
+        .widget-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .widget-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 10px;
+        }
+
+        /* Sidebar search form (original) */
+        .search-form {
+            display: flex;
+            width: 100%;
+            gap: 7px;
+        }
+
+        .search-input {
+            flex: 1;
+            min-width: 0; /* override any fixed width */
+            padding: 12px 15px;
+            border: 2px solid #f0f0f0;
+            border-radius: 50px;
+            font-size: 14px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            border-color: #FF6B6B;
+        }
+
+        .search-btn {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .search-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* ক্যাটাগরি লিস্ট */
+        .category-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .category-list li {
+            margin-bottom: 12px;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .category-list a {
+            display: flex;
+            justify-content: space-between;
+            color: #666;
+            text-decoration: none;
+            padding: 8px 0;
+            transition: all 0.3s ease;
+        }
+
+        .category-list a:hover {
+            color: #FF6B6B;
+            padding-left: 8px;
+        }
+
+        .category-list span {
+            background: #f0f0f0;
+            padding: 2px 8px;
+            border-radius: 50px;
+            font-size: 12px;
+        }
+
+        /* সাম্প্রতিক পোস্ট */
+        .recent-post {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .recent-post:last-child {
+            margin-bottom: 0;
+        }
+
+        .recent-post-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 10px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .recent-post-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .recent-post-content h4 {
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+
+        .recent-post-content h4 a {
+            color: #2C3E50;
+            text-decoration: none;
+        }
+
+        .recent-post-content h4 a:hover {
+            color: #FF6B6B;
+        }
+
+        .recent-post-date {
+            font-size: 12px;
+            color: #999;
+        }
+
+        /* ট্যাগ ক্লাউড */
+        .tag-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: #f0f0f0;
+            color: #666;
+            padding: 6px 15px;
+            border-radius: 50px;
+            font-size: 13px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .tag:hover {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+        }
+
+        /* Back to Top Button */
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            z-index: 9999;
+            box-shadow: 0 5px 20px rgba(255, 107, 107, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .back-to-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.6);
+            border-color: white;
+        }
+
+        .footer-section {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* Responsive adjustments for blog header */
+        @media (max-width: 768px) {
+            .blog-header h1 {
+                font-size: 36px;
+            }
+            .blog-header {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .blog-header h1 {
+                font-size: 30px;
+            }
+            .blog-header p {
+                font-size: 16px;
+            }
+            .blog-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== Navbar (with search input field, exactly like contact.html) ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> TastyBites
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">মেনু</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="recipe.html">রেসিপি</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="blog.html">ব্লগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">যোগাযোগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about us.html">আমাদের সম্পর্কে</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center flex-wrap">
+                    <!-- Navbar search with input field (replaces old button) -->
+                    <div class="navbar-search">
+                        <i class="fas fa-search me-2"></i>
+                        <input type="text" class="navbar-search-input" id="navbarSearchInput" placeholder="অর্ডার করুণ...">
+                    </div>
+                    <div class="nav-icons">
+                        <a href="#" class="icon-item">
+                            <i class="far fa-heart"></i>
+                            <span class="badge">5</span>
+                        </a>
+                        <a href="#" class="icon-item">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">3</span>
+                        </a>
+                        <a href="#" class="icon-item">
+                            <div class="user-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>আমাদের ব্লগ</h1>
+            <p>খাবার নিয়ে গল্প, টিপস, রেসিপি ও আরও অনেক কিছু</p>
+        </div>
+    </section>
+
+    <!-- Main Blog Section (unchanged) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- বাম কলাম: ব্লগ পোস্ট গ্রিড -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- পোস্ট ১ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=400&auto=format" alt="বিরিয়ানি">
+                                    <span class="blog-category">রেসিপি</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ১৫ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">হায়দরাবাদি চিকেন বিরিয়ানি</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> শেফ রহিম</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        আসল হায়দরাবাদি স্টাইলে মশলাদার বিরিয়ানি বানানোর সহজ রেসিপি। দমে রাখা চাল ও মাংসের স্বাদ আপনাকে মুগ্ধ করবে।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- পোস্ট ২ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&auto=format" alt="বার্গার">
+                                    <span class="blog-category">টিপস</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ১২ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">পারফেক্ট বার্গার বানানোর ৫ টিপস</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> করিম শেফ</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        ঘরেই রেস্টুরেন্টের মতো বার্গার বানাতে চান? জেনে নিন বিশেষ টিপস যা আপনার বার্গারকে করবে স্পেশাল।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- পোস্ট ৩ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&auto=format" alt="ডোনাট">
+                                    <span class="blog-category">ডেজার্ট</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ১০ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">চকলেট ডোনাট: ইজি রেসিপি</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> ফাতেমা</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        নরম, স্পঞ্জি ডোনাট চকলেট কোটিং সহ। খুব সহজেই বানিয়ে ফেলতে পারবেন এই ডোনাট। পরিবার খুশি হবে।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- পোস্ট ৪ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&auto=format" alt="পিৎজা">
+                                    <span class="blog-category">ইটালিয়ান</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ৮ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">হ্যান্ডমেড পিৎজা ক্রাস্ট</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> শেফ জান্নাত</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        পিৎজার ক্রাস্ট যদি ঠিক না হয়, পুরো পিৎজার স্বাদ নষ্ট। জেনে নিন কীভাবে বানাবেন পারফেক্ট ক্রাস্ট।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- পোস্ট ৫ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&auto=format" alt="চিকেন">
+                                    <span class="blog-category">টিপস</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ৫ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">ক্রিস্পি ফ্রাইড চিকেনের সিক্রেট</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> করিম শেফ</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        বাইরের মতো ক্রিস্পি আর ভিতরে জুসি চিকেন - কীভাবে বানাবেন? জেনে নিন আমাদের শেফের টিপস।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- পোস্ট ৬ -->
+                        <div class="col-md-6">
+                            <div class="blog-card">
+                                <div class="blog-img">
+                                    <img src="https://images.unsplash.com/photo-1606491956680-43eef2c8826d?w=400&auto=format" alt="ইলিশ">
+                                    <span class="blog-category">ঐতিহ্যবাহী</span>
+                                    <span class="blog-date"><i class="far fa-calendar-alt"></i> ১ মার্চ, ২০২৪</span>
+                                </div>
+                                <div class="blog-content">
+                                    <h3 class="blog-title"><a href="#">ইলিশের পাঁচ পদক</a></h3>
+                                    <div class="blog-meta">
+                                        <span><i class="fas fa-user"></i> রহিম শেফ</span>
+                                    </div>
+                                    <p class="blog-excerpt">
+                                        বাঙালির প্রিয় ইলিশ দিয়ে বানানো পাঁচটি ভিন্ন পদ - সরষে ইলিশ, ভাপা ইলিশ, ইলিশ পোলাও, ইলিশ পাতুরি ও ইলিশ ফ্রাই।
+                                    </p>
+                                    <a href="#" class="read-more">আরও পড়ুন <i class="fas fa-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ডান কলাম: সাইডবার (unchanged) -->
+                <div class="col-lg-4">
+                    <!-- সার্চ উইজেট -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">খুঁজুন</h3>
+                        <div class="search-form">
+                            <input type="text" class="search-input" id="sidebarSearch" placeholder="রেসিপি খুঁজুন...">
+                            <button class="search-btn" id="sidebarSearchBtn"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- ক্যাটাগরি উইজেট -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">ক্যাটাগরি</h3>
+                        <ul class="category-list">
+                            <li><a href="#">রেসিপি <span>২৩</span></a></li>
+                            <li><a href="#">রান্নার টিপস <span>১৫</span></a></li>
+                            <li><a href="#">ডেজার্ট <span>১২</span></a></li>
+                            <li><a href="#">স্বাস্থ্য টিপস <span>৮</span></a></li>
+                            <li><a href="#">খাবারের গল্প <span>১০</span></a></li>
+                            <li><a href="#">স্থানীয় খাবার <span>১৮</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- সাম্প্রতিক পোস্ট উইজেট -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">সাম্প্রতিক পোস্ট</h3>
+                        <div class="recent-post">
+                            <div class="recent-post-img">
+                                <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=100&h=100&fit=crop" alt="বিরিয়ানি">
+                            </div>
+                            <div class="recent-post-content">
+                                <h4><a href="#">হায়দরাবাদি চিকেন বিরিয়ানি</a></h4>
+                                <div class="recent-post-date">১৫ মার্চ, ২০২৪</div>
+                            </div>
+                        </div>
+                        <div class="recent-post">
+                            <div class="recent-post-img">
+                                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=100&h=100&fit=crop" alt="বার্গার">
+                            </div>
+                            <div class="recent-post-content">
+                                <h4><a href="#">পারফেক্ট বার্গারের টিপস</a></h4>
+                                <div class="recent-post-date">১২ মার্চ, ২০২৪</div>
+                            </div>
+                        </div>
+                        <div class="recent-post">
+                            <div class="recent-post-img">
+                                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=100&h=100&fit=crop" alt="ডোনাট">
+                            </div>
+                            <div class="recent-post-content">
+                                <h4><a href="#">চকলেট ডোনাট রেসিপি</a></h4>
+                                <div class="recent-post-date">১০ মার্চ, ২০২৪</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ট্যাগ ক্লাউড উইজেট -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">ট্যাগস</h3>
+                        <div class="tag-cloud">
+                            <a href="#" class="tag">বিরিয়ানি</a>
+                            <a href="#" class="tag">বার্গার</a>
+                            <a href="#" class="tag">পিৎজা</a>
+                            <a href="#" class="tag">ডেজার্ট</a>
+                            <a href="#" class="tag">চিকেন</a>
+                            <a href="#" class="tag">মাছ</a>
+                            <a href="#" class="tag">পাস্তা</a>
+                            <a href="#" class="tag">রেসিপি</a>
+                            <a href="#" class="tag">টিপস</a>
+                            <a href="#" class="tag">স্বাস্থ্য</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top-btn" title="উপরে যান">
+        <i class="fas fa-arrow-up"></i>
+        <span class="btn-text">উপরে</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <p>&copy; ২০২৪ TastyBites. সমস্ত অধিকার সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script>
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', function () {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+        backToTopBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile menu close on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                    document.querySelector('.navbar-toggler').click();
+                }
+            });
+        });
+
+        // Navbar search functionality (Enter key)
+        const navbarSearchInput = document.getElementById('navbarSearchInput');
+        function performNavbarSearch() {
+            const searchTerm = navbarSearchInput.value.trim();
+            if (searchTerm === '') {
+                alert('দয়া করে কিছু লিখুন');
+                return;
+            }
+            alert(`আপনি খুঁজছেন: "${searchTerm}" (navbar search)`);
+            // আপনার লজিক এখানে বসান
+        }
+        if (navbarSearchInput) {
+            navbarSearchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    performNavbarSearch();
+                }
+            });
+        }
+
+        // (Optional) Sidebar search functionality (if you want it to work)
+        const sidebarSearch = document.getElementById('sidebarSearch');
+        const sidebarSearchBtn = document.getElementById('sidebarSearchBtn');
+        function performSidebarSearch() {
+            const searchTerm = sidebarSearch.value.trim();
+            if (searchTerm === '') {
+                alert('দয়া করে কিছু লিখুন');
+                return;
+            }
+            alert(`আপনি খুঁজছেন: "${searchTerm}" (sidebar search)`);
+        }
+        if (sidebarSearchBtn) {
+            sidebarSearchBtn.addEventListener('click', performSidebarSearch);
+        }
+        if (sidebarSearch) {
+            sidebarSearch.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    performSidebarSearch();
+                }
+            });
+        }
+    </script>
+</body>
+</html>

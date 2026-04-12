@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>যোগাযোগ | TastyBites</title>
+    <!-- Bootstrap CSS (same as blog.html) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
+    <!-- Font Awesome (same) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Font (same) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS (style.css) – contains base navbar, footer, back-to-top styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* === contact page specific styles (matches blog.html's extra style pattern) === */
+
+        /* header – exactly like .blog-header */
+        .contact-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .contact-header p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* === cards: exactly like .blog-card === */
+        .contact-card {
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 107, 107, 0.15);
+            border-color: #FF6B6B;
+        }
+
+        .contact-card .card-content {
+            padding: 25px 20px;
+        }
+
+        /* icon for contact cards */
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 30px;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover .contact-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .contact-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .contact-card p {
+            color: #666;
+            margin-bottom: 8px;
+            line-height: 1.7;
+            text-align: center;
+        }
+
+        .contact-card a {
+            color: #666;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .contact-card a:hover {
+            color: #FF6B6B;
+        }
+
+        /* form card – uses same contact-card, with inner form styling */
+        .form-card .card-content {
+            padding: 30px;
+        }
+
+        .form-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .form-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 10px;
+        }
+
+        /* form controls – like .search-input but full width */
+        .form-label {
+            font-weight: 600;
+            color: #2C3E50;
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            padding: 12px 15px;
+            border: 2px solid #f0f0f0;
+            border-radius: 12px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+
+        .form-control:focus {
+            border-color: #FF6B6B;
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+            background: white;
+        }
+
+        /* submit button – like .search-btn but larger */
+        .submit-btn {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 107, 107, 0.5);
+        }
+
+        .submit-btn i {
+            margin-right: 8px;
+        }
+
+        /* map card – no extra padding, iframe fills the card */
+        .map-card {
+            padding: 0;
+            height: 100%;
+            min-height: 350px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* social card */
+        .social-card .card-content {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .social-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .social-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            width: 60px;
+            height: 60px;
+            background: #f0f0f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 24px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-link:hover {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        /* responsive adjustments (same as blog.html) */
+        @media (max-width: 768px) {
+            .contact-header h1 {
+                font-size: 36px;
+            }
+            .contact-header {
+                padding: 60px 0;
+            }
+            .form-title {
+                font-size: 28px;
+            }
+            .social-title {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .contact-header h1 {
+                font-size: 30px;
+            }
+            .contact-header p {
+                font-size: 16px;
+            }
+            .contact-card .card-content {
+                padding: 20px;
+            }
+            .social-link {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== NAVBAR (exactly the same as blog.html) ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> TastyBites
+            </a>
+
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">মেনু</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="recipe.html">রেসিপি</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">যোগাযোগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about us.html">আমাদের সম্পর্কে</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side Buttons and Icons -->
+                <div class="d-flex align-items-center flex-wrap">
+                    <!-- Search button with input field -->
+                    <div class="search-btn">
+                        <i class="fas fa-search me-2"></i>
+                        <input type="text" class="search-input" id="navbarSearchInput" placeholder="অর্ডার করুণ...">
+                    </div>
+
+                    <!-- Icons Section -->
+                    <div class="nav-icons">
+                        <!-- Heart Icon (Wishlist) -->
+                        <a href="favorite.html" class="icon-item">
+                            <i class="far fa-heart"></i>
+                            <span class="badge">5</span>
+                        </a>
+
+                        <!-- Cart Icon -->
+                        <a href="cart.html" class="icon-item">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">3</span>
+                        </a>
+
+                        <!-- User Icon -->
+                        <a href="singinsingup.html" class="icon-item">
+                            <div class="user-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HEADER (matches blog-header style) ===== -->
+    <section class="contact-header">
+        <div class="container">
+            <h1>যোগাযোগ করুন</h1>
+            <p>আমরা আপনার কথা শুনতে চাই। কোন প্রশ্ন, মতামত বা প্রয়োজনে আমাদের জানাতে পারেন।</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT INFO (three cards in a row) + FORM SECTION ===== -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Three contact cards (phone, email, address) in a row on large screens -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="contact-card h-100">
+                        <div class="card-content">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3>ফোন করুন</h3>
+                            <p><a href="tel:+8801712345678">+৮৮০ ১৭১২-৩৪৫৬৭৮</a></p>
+                            <p><a href="tel:+8801987654321">+৮৮০ ১৯৮৭-৬৫৪৩২১</a></p>
+                            <p class="mt-3 text-muted">২৪/৭ গ্রাহক সেবা</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card h-100">
+                        <div class="card-content">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>ইমেইল</h3>
+                            <p><a href="mailto:info@tastybites.com">info@tastybites.com</a></p>
+                            <p><a href="mailto:support@tastybites.com">support@tastybites.com</a></p>
+                            <p class="mt-3 text-muted">২৪ ঘন্টার মধ্যে উত্তর</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card h-100">
+                        <div class="card-content">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>ঠিকানা</h3>
+                            <p>১২৩, গুলশান অ্যাভিনিউ</p>
+                            <p>ঢাকা-১২১২, বাংলাদেশ</p>
+                            <p class="mt-3 text-muted">সকাল ১০টা - রাত ১০টা</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact form (full width) -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="contact-card form-card">
+                        <div class="card-content">
+                            <h2 class="form-title">আমাদের বার্তা পাঠান</h2>
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">আপনার নাম</label>
+                                        <input type="text" class="form-control" placeholder="নাম লিখুন" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">ইমেইল</label>
+                                        <input type="email" class="form-control" placeholder="ইমেইল" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">বিষয়</label>
+                                        <input type="text" class="form-control" placeholder="বিষয়">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">বার্তা</label>
+                                        <textarea class="form-control" rows="5" placeholder="আপনার বার্তা লিখুন..."></textarea>
+                                    </div>
+                                    <div class="col-12 text-center mt-3">
+                                        <button type="submit" class="submit-btn">
+                                            <i class="fas fa-paper-plane"></i> বার্তা পাঠান
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAP + SOCIAL SECTION (map first, then social) ===== -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <!-- MAP CARD -->
+                <div class="col-lg-7">
+                    <div class="contact-card map-card">
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.835565798097!2d90.40666631543283!3d23.79280959315656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7c3b6b9b9b9%3A0x6b9b9b9b9b9b9b9b!2sGulshan%20Avenue%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1620000000000!5m2!1sen!2sbd" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+                <!-- SOCIAL CARD -->
+                <div class="col-lg-5">
+                    <div class="contact-card social-card">
+                        <div class="card-content">
+                            <h3 class="social-title">সোশ্যাল মিডিয়ায় আমাদের সাথে থাকুন</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                            <p class="mt-4 text-muted">সর্বশেষ আপডেট ও অফার পেতে ফলো করুন</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BACK TO TOP BUTTON (same as blog.html) ===== -->
+    <button id="backToTop" class="back-to-top-btn" title="উপরে যান">
+        <i class="fas fa-arrow-up"></i>
+        <span class="btn-text">উপরে</span>
+    </button>
+
+    <!-- ===== FOOTER (same as blog.html) ===== -->
+    <footer class="footer-section">
+        <div class="container">
+            <p>&copy; ২০২৪ TastyBites. সমস্ত অধিকার সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS (back to top + mobile menu close – identical to blog.html) -->
+    <script>
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', function () {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+        backToTopBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile menu close on link click (same as blog)
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    document.querySelector('.navbar-toggler').click();
+                }
+            });
+        });
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

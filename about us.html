@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের সম্পর্কে | TastyBites</title>
+    <!-- Bootstrap CSS (same as blog.html) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
+    <!-- Font Awesome (same) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Font (same) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Main CSS (same as blog.html) -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- inline styles only for about page specific layout (does NOT override navbar/menu – those come from style.css like blog.html) -->
+    <style>
+        /* ===== about page specific styles ===== */
+        /* these are in addition to style.css, just like blog.html has its own extra styles */
+        .about-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('/image/well-done-steak-homemade-potatoes.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .about-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .about-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* section titles (same gradient accent) */
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 40px;
+            position: relative;
+            text-align: center;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 10px;
+        }
+
+        .section-icon {
+            font-size: 2.5rem;
+            color: #FF6B6B;
+            margin-bottom: 1rem;
+        }
+
+        /* hover card effect (identical to blog card hover) */
+        .hover-card {
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            border-radius: 15px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .hover-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 107, 107, 0.15);
+            border-color: #FF6B6B;
+        }
+
+        /* story card */
+        .story-card {
+            padding: 30px;
+            height: 100%;
+        }
+
+        .story-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .feature-badge {
+            background: #f8f9fa;
+            border-radius: 40px;
+            padding: 0.5rem 1.5rem;
+            font-weight: 500;
+            color: #2C3E50;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+            display: inline-block;
+        }
+
+        .feature-badge:hover {
+            transform: translateY(-3px);
+            background: #e9ecef;
+        }
+
+        .feature-badge i {
+            color: #FF6B6B;
+            margin-right: 8px;
+        }
+
+        .brand-badge {
+            background: #f8f9fa;
+            border-radius: 40px;
+            padding: 1rem 1.5rem;
+            font-weight: 500;
+            color: #2C3E50;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            display: block;
+            text-align: center;
+        }
+
+        .brand-badge:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+        }
+
+        .brand-badge i {
+            margin-right: 8px;
+        }
+
+        .brand-badge:hover i {
+            color: white;
+        }
+
+        .stats-card {
+            padding: 2rem 1rem;
+            text-align: center;
+            height: 100%;
+        }
+
+        .stats-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #FF6B6B;
+            line-height: 1.2;
+        }
+
+        .cuisine-card {
+            padding: 30px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .cuisine-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 32px;
+        }
+
+        .recipe-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .recipe-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .recipe-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .recipe-card:hover .recipe-img img {
+            transform: scale(1.1);
+        }
+
+        .recipe-content {
+            padding: 20px;
+        }
+
+        .recipe-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2C3E50;
+            margin-bottom: 8px;
+        }
+
+        .recipe-desc {
+            color: #666;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .branch-card {
+            padding: 25px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .branch-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 28px;
+        }
+
+        .service-area {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            border-radius: 15px;
+            padding: 40px;
+            color: white;
+        }
+
+        .district-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .district-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .district-item:hover {
+            background: white;
+            color: #FF6B6B;
+            transform: scale(1.05);
+        }
+
+        /* responsive tweaks (same as blog.html) */
+        @media (max-width: 768px) {
+            .about-header h1 {
+                font-size: 36px;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== exactly the same as blog.html (same classes, same icons, same structure) -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> TastyBites
+            </a>
+
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">মেনু</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="recipe.html">রেসিপি</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">যোগাযোগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="about us.html">আমাদের সম্পর্কে</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side Buttons and Icons -->
+                <div class="d-flex align-items-center flex-wrap">
+                    <!-- Search button with input field -->
+                    <div class="search-btn">
+                        <i class="fas fa-search me-2"></i>
+                        <input type="text" class="search-input" id="navbarSearchInput" placeholder="অর্ডার করুণ...">
+                    </div>
+
+                    <!-- Icons Section -->
+                    <div class="nav-icons">
+                        <!-- Heart Icon (Wishlist) -->
+                        <a href="favorite.html" class="icon-item">
+                            <i class="far fa-heart"></i>
+                            <span class="badge">5</span>
+                        </a>
+
+                        <!-- Cart Icon -->
+                        <a href="cart.html" class="icon-item">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">3</span>
+                        </a>
+
+                        <!-- User Icon -->
+                        <a href="singinsingup.html" class="icon-item">
+                            <div class="user-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header (about version, but design language matches blog header) -->
+    <section class="about-header">
+        <div class="container">
+            <h1>আমাদের সম্পর্কে</h1>
+            <p>স্বাদের যাত্রা – স্থানীয় শিকড় থেকে বিশ্বব্যাপী স্বাদ</p>
+        </div>
+    </section>
+
+    <!-- Our Story Section (hover-card used) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="story-card hover-card">
+                        <h2 class="fw-bold mb-4" style="color: #2C3E50;">আমরা <span style="color: #FF6B6B;">বাংলার
+                                হৃদয়</span> নিয়ে আসি আপনার পাতে</h2>
+                        <p class="story-text">TastyBites-এর যাত্রা শুরু ২০১৫ সালে ঢাকা শহরের একটি ছোট ক্যাফে থেকে।
+                            আমাদের লক্ষ্য ছিল মানুষকে খাঁটি, সুস্বাদু ও মানসম্মত খাবার পরিবেশন করা। আজ আমরা সারা
+                            বাংলাদেশে ছড়িয়ে পড়া একটি বড় নেটওয়ার্ক। আমরা বিশ্বাস করি, ভালো খাবার মানুষের মুখে হাসি
+                            ফোটায়।</p>
+                        <p class="story-text">আমাদের কমিটমেন্ট মানসম্মত, হাইজিন এবং ইনোভেশন আমাদেরকে একটি প্রিয় নাম করে
+                            তুলেছে। আমাদের সিগনেচার কাচ্চি হোক বা সময়-সম্মানিত ঐতিহ্যবাহী রেসিপি, প্রতিটি পদই একটি গল্প
+                            বলে।</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <span class="feature-badge"><i class="fas fa-check-circle"></i>১০০% হালাল</span>
+                            <span class="feature-badge"><i class="fas fa-leaf"></i>তাজা উপকরণ</span>
+                            <span class="feature-badge"><i class="fas fa-truck"></i>৬৪ জেলায় ডেলিভারি</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="image/well-done-steak-homemade-potatoes.jpg"
+                        alt="আমাদের রান্নাঘর" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Partners -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-icon"><i class="fas fa-medal"></i></div>
+                <h2 class="section-title">আমাদের ব্র্যান্ড পার্টনার</h2>
+                <p class="text-muted">শিল্পের সবচেয়ে প্রিয় নামগুলোর সাথে আমরা কাজ করি</p>
+            </div>
+            <div class="row justify-content-center g-4">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-store"></i> কাচ্চি ভাই</div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-store"></i> কাচ্চি ডাইন</div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-store"></i> সুলতানস ডাইন</div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-store"></i> পাঁচ ভাই</div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-store"></i> ভোজ কোম্পানি</div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="brand-badge hover-card"><i class="fas fa-globe"></i> দেশি স্পাইস</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desi & Bideshi + Own Recipes -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="cuisine-card hover-card">
+                        <div class="cuisine-icon"><i class="fas fa-utensil-spoon"></i></div>
+                        <h3 class="fw-bold mb-3">দেশি <span style="color:#FF6B6B;">⏤</span> বিদেশি</h3>
+                        <p class="text-muted">ঐতিহ্যবাহী <strong>কাচ্চি, বিরিয়ানি, ভুনা খিচুড়ি</strong> থেকে শুরু করে
+                            কন্টিনেন্টাল পাস্তা, থাই কারি এবং চাইনিজ সিজলার — আমরা দুটি জগতেই দক্ষ। আমাদের শেফরা
+                            প্রামাণিকতা ও আন্তর্জাতিক কৌশল মিশিয়ে দেন।</p>
+                        <div class="d-flex justify-content-center gap-4 mt-4">
+                            <span><i class="fas fa-check-circle text-success me-1"></i> দেশি ফেবারিট</span>
+                            <span><i class="fas fa-check-circle text-success me-1"></i> আন্তর্জাতিক ক্লাসিক</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="cuisine-card hover-card">
+                        <div class="cuisine-icon"><i class="fas fa-book-open"></i></div>
+                        <h3 class="fw-bold mb-3">আমাদের নিজস্ব রেসিপি</h3>
+                        <p class="text-muted">আমরা আমাদের প্রতিষ্ঠাতাদের দ্বারা উদ্ভাবিত সিগনেচার রেসিপিগুলোর জন্য
+                            গর্বিত। <strong>স্পেশাল নিহারি, মোরগ পোলাও, ফিউশন কাবাব</strong> এবং আমাদের সিক্রেট মশলা
+                            মিশ্রণ আমাদেরকে অনন্য করে তোলে। প্রতিটি কামড় আমাদের গল্প বলে।</p>
+                        <div class="d-flex justify-content-center gap-4 mt-4">
+                            <span><i class="fas fa-star text-warning me-1"></i> সিক্রেট ফ্যামিলি রেসিপি</span>
+                            <span><i class="fas fa-star text-warning me-1"></i> শেফস স্পেশাল</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Recipes Grid (exact card style as blog) -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">আমাদের নিজস্ব রেসিপি</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="recipe-card hover-card">
+                        <div class="recipe-img">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="কাচ্চি">
+                        </div>
+                        <div class="recipe-content">
+                            <h3 class="recipe-name">টেস্টি বিটস স্পেশাল কাচ্চি</h3>
+                            <p class="recipe-desc">মাটন, দই, জাফরান ও নানা মশলার সমন্বয়ে তৈরি আমাদের স্পেশাল কাচ্চি
+                                বিরিয়ানি।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="recipe-card hover-card">
+                        <div class="recipe-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="পিৎজা">
+                        </div>
+                        <div class="recipe-content">
+                            <h3 class="recipe-name">টেস্টি বিটস চিজি পিৎজা</h3>
+                            <p class="recipe-desc">হ্যান্ডমেড ক্রাস্ট, তিন ধরনের চিজ ও টাটকা টপিংস – আমাদের বিশেষ
+                                রেসিপি।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="recipe-card hover-card">
+                        <div class="recipe-img">
+                            <img src="image/top-view-delicious-fish-meal-tray.jpg"
+                                alt="ইলিশ">
+                        </div>
+                        <div class="recipe-content">
+                            <h3 class="recipe-name">টেস্টি বিটস ইলিশ প্লাটার</h3>
+                            <p class="recipe-desc">সরষে ইলিশ, ইলিশ ভাপা, ইলিশ ফ্রাই – তিন পদে ইলিশের আস্বাদন।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats & Branches -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h2 class="section-title">সারাদেশে আমাদের অবস্থান</h2>
+                <p class="text-muted">মেট্রোপলিটন শহর থেকে প্রত্যন্ত অঞ্চল – আমরা প্রতিটি কোণায় পৌঁছে যাই</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="stats-card hover-card">
+                        <div class="stats-number">১৫+</div>
+                        <p class="fw-semibold mt-2">মূল শাখা</p>
+                        <small class="text-muted">ঢাকা, চট্টগ্রাম, সিলেট, খুলনা, রাজশাহী, বরিশাল, রংপুর, ময়মনসিংহ ও
+                            আরও</small>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="stats-card hover-card">
+                        <div class="stats-number">৬৪</div>
+                        <p class="fw-semibold mt-2">জেলা কাভারেজ</p>
+                        <small class="text-muted">বাংলাদেশের প্রতিটি জেলা – আমরা ডেলিভারি করি বা পার্টনার আউটলেট
+                            আছে</small>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="stats-card hover-card">
+                        <div class="stats-number">২০০+</div>
+                        <p class="fw-semibold mt-2">ডেলিভারি পয়েন্ট</p>
+                        <small class="text-muted">পিকআপ স্টেশন ও ফ্র্যাঞ্চাইজ কাউন্টার সহ</small>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="stats-card hover-card">
+                        <div class="stats-number">⭐ ৪.৮</div>
+                        <p class="fw-semibold mt-2">গ্রাহক রেটিং</p>
+                        <small class="text-muted">সব প্ল্যাটফর্মে প্রশংসিত</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branch list + service note -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h4 class="fw-bold mb-4"><i class="fas fa-store-alt me-2" style="color:#FF6B6B;"></i>প্রধান শাখা ও
+                        সিটি ব্রাঞ্চ</h4>
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>গুলশান, ঢাকা</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>ধানমন্ডি, ঢাকা</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>চট্টগ্রাম জিইসি</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>সিলেট জিন্দাবাজার</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>খুলনা সিটি সেন্টার</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>রাজশাহী সাহেব বাজার</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>বরিশাল সদর রোড</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>রংপুর মডার্ন মোড়</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>ময়মনসিংহ টাউন হল</div>
+                        <div class="col"><i class="fas fa-location-dot text-danger me-2"></i>কুমিল্লা</div>
+                    </div>
+                </div>
+                <div class="col-lg-5 mt-4 mt-lg-0">
+                    <div class="bg-white p-4 rounded-4 shadow-sm border">
+                        <h5><i class="fas fa-truck-fast me-2" style="color:#FF6B6B;"></i>৬৪ জেলায় সেবা</h5>
+                        <p class="text-muted mb-0">হ্যাঁ, আমরা বাংলাদেশের প্রতিটি জেলায় সেবা দিই। আমাদের নিজস্ব
+                            ডেলিভারি ফ্লিট এবং বিশ্বস্ত পার্টনারদের মাধ্যমে আপনার প্রিয় খাবার পৌঁছে যায় এমনকি সবচেয়ে
+                            প্রত্যন্ত উপজেলায়ও।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 64 Districts Service Area (full width gradient card) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="service-area hover-card">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="stats-number text-white">৬৪</div>
+                        <div class="fs-3">টি জেলায় আমাদের সেবা</div>
+                        <p class="mt-3">দেশের প্রতিটি প্রান্তে আমরা পৌঁছে দিচ্ছি খাবারের স্বাদ</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="district-grid">
+                            <span class="district-item">ঢাকা</span><span class="district-item">চট্টগ্রাম</span><span
+                                class="district-item">সিলেট</span>
+                            <span class="district-item">খুলনা</span><span class="district-item">বরিশাল</span><span
+                                class="district-item">রাজশাহী</span>
+                            <span class="district-item">রংপুর</span><span class="district-item">ময়মনসিংহ</span><span
+                                class="district-item">কুমিল্লা</span>
+                            <span class="district-item">নোয়াখালী</span><span class="district-item">বগুড়া</span><span
+                                class="district-item">দিনাজপুর</span>
+                            <span class="district-item">জামালপুর</span><span class="district-item">পাবনা</span><span
+                                class="district-item">কুষ্টিয়া</span>
+                            <span class="district-item">যশোর</span><span class="district-item">সাতক্ষীরা</span><span
+                                class="district-item">মাগুরা</span>
+                            <span class="district-item">ফরিদপুর</span><span class="district-item">গোপালগঞ্জ</span><span
+                                class="district-item">শরীয়তপুর</span>
+                            <span class="district-item">চাঁদপুর</span><span
+                                class="district-item">ব্রাহ্মণবাড়িয়া</span><span
+                                class="district-item">সুনামগঞ্জ</span>
+                            <span class="district-item">হবিগঞ্জ</span><span class="district-item">মৌলভীবাজার</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA (same button style) -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h3 class="fw-bold">ঐতিহ্য ও তার বাইরের স্বাদ নিতে প্রস্তুত?</h3>
+            <p class="lead">আমাদের যেকোনো শাখায় ভিজিট করুন বা আপনার জেলায় ডেলিভারির জন্য অনলাইনে অর্ডার করুন।</p>
+            <button class="btn btn-primary btn-lg px-5 py-3 mt-2 rounded-pill"
+                style="background: linear-gradient(45deg, #FF6B6B, #FF8E53); border: none;">
+                <i class="fas fa-arrow-right me-2"></i>নিকটবর্তী শাখা খুঁজুন
+            </button>
+        </div>
+    </section>
+
+    <!-- Back to Top Button (exactly like blog.html) -->
+    <button id="backToTop" class="back-to-top-btn" title="উপরে যান">
+        <i class="fas fa-arrow-up"></i>
+        <span class="btn-text">উপরে</span>
+    </button>
+
+    <!-- Footer (same as blog.html) -->
+    <footer class="footer-section">
+        <div class="container">
+            <p>&copy; ২০২৪ TastyBites. সমস্ত অধিকার সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (same) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS (same back to top + mobile menu close) -->
+    <script>
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', function () {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+        backToTopBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile menu close on link click (same as blog.html)
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    document.querySelector('.navbar-toggler').click();
+                }
+            });
+        });
+
+        // ===== অটো-অ্যাকটিভ নেভ লিংক (স্পেস সহ ফাইলনেম সাপোর্ট করে) =====
+        (function setActiveNav() {
+            // বর্তমান পৃষ্ঠার পুরো URL থেকে ফাইলনাম বের করা (যেমন 'about us.html' এর জন্য 'about%20us.html')
+            let currentPage = window.location.pathname.split('/').pop();
+
+            // যদি ফাইলনেম না থাকে (যেমন হোমপেজ), তাহলে 'index.html' ধরা হবে
+            if (!currentPage) currentPage = 'index.html';
+
+            // ইউআরএল এনকোডেড স্ট্রিংকে ডিকোড করে 'about%20us.html' -> 'about us.html'
+            const decodedPage = decodeURIComponent(currentPage);
+
+            document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+                const linkPage = link.getAttribute('href');
+                // আসল href-এর সাথে তুলনা (যেমন 'about us.html')
+                if (linkPage === decodedPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        })();
+        // মোবাইল মেনুর বাইরে ক্লিক করলে মেনু বন্ধ হবে
+        document.addEventListener('click', function (event) {
+            const navbar = document.querySelector('.navbar-collapse');
+            const toggler = document.querySelector('.navbar-toggler');
+
+            // যদি মেনু খোলা থাকে এবং ক্লিক করা জায়গাটি মেনু বা টগল বাটনের ভিতরে না হয়
+            if (navbar.classList.contains('show') &&
+                !navbar.contains(event.target) &&
+                !toggler.contains(event.target)) {
+
+                // টগল বাটনে ক্লিক করার মতো ইভেন্ট ট্রিগার করি
+                toggler.click();
+            }
+        });
+    </script>
+
+</body>
+
+</html>

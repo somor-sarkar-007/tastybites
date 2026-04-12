@@ -1,0 +1,2594 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> হোম-TastyBites</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="image/logo.png">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Font for Professional Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> TastyBites
+            </a>
+
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="menu.html">মেনু</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="recipe.html">রেসিপি</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="contact.html">যোগাযোগ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="about us.html">আমাদের সম্পর্কে</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side Buttons and Icons -->
+                <div class="d-flex align-items-center flex-wrap">
+                    <!-- Search button with input field -->
+                    <div class="search-btn">
+                        <i class="fas fa-search me-2"></i>
+                        <input type="text" class="search-input" id="navbarSearchInput" placeholder="অর্ডার করুণ...">
+                    </div>
+
+                    <!-- Icons Section -->
+                    <div class="nav-icons">
+                        <!-- Heart Icon (Wishlist) -->
+                        <a href="favorite.html" class="icon-item">
+                            <i class="far fa-heart"></i>
+                            <span class="badge">5</span>
+                        </a>
+
+                        <!-- Cart Icon -->
+                        <a href="cart.html" class="icon-item">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">3</span>
+                        </a>
+
+                        <!-- User Icon -->
+                        <a href="singinsingup.html" class="icon-item">
+                            <div class="user-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+    <!-- Carousel Start -->
+    <div id="foodCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+
+        <!-- Carousel Inner -->
+        <div class="carousel-inner">
+            <!-- Slide 1 - Burger -->
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80"
+                    class="d-block w-100" alt="Burger">
+                <div class="carousel-caption">
+                    <h3>স্বাদে অতুলনীয়</h3>
+                    <p>তাজা সবজি ও মাংসের পারফেক্ট কম্বিনেশন, আসুন স্বাদ নিন আমাদের স্পেশাল বার্গারের</p>
+                    <a href="#" class="btn btn-primary">অর্ডার করুন</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 - Pizza -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1981&q=80"
+                    class="d-block w-100" alt="Pizza">
+                <div class="carousel-caption">
+                    <h3>ইটালিয়ান মাস্টারপিস</h3>
+                    <p>ক্রিস্পি ক্রাস্ট, মেল্টেড চিজ আর ফ্রেশ টপিংস - আমাদের পিৎজা আপনাকে পাগল করে দেবে</p>
+                    <a href="#" class="btn btn-primary">অর্ডার করুন</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 - Pasta -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80"
+                    class="d-block w-100" alt="Pasta">
+                <div class="carousel-caption">
+                    <h3>ক্রিমি ইটালিয়ান পাস্তা</h3>
+                    <p>হাতেকলমে বানানো সস আর আল ডেন্তে পাস্তা - খেতে ভুলবেন না</p>
+                    <a href="#" class="btn btn-primary">অর্ডার করুন</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 - Sushi -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                    class="d-block w-100" alt="Sushi">
+                <div class="carousel-caption">
+                    <h3>জাপানিজ ডিলাইট</h3>
+                    <p>তাজা মাছ আর ভিনেগার রাইসের অসাধারণ কম্বিনেশন - সুশি লাভারদের জন্য</p>
+                    <a href="#" class="btn btn-primary">অর্ডার করুন</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- Carousel End -->
+    <!-- Products Section Start -->
+    <section class="products-section py-5">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">আমাদের স্পেশাল খাবার</h2>
+                    <p class="section-subtitle">স্বাদে ও মানে সেরা, আপনার জন্য আমাদের স্পেশাল আইটেম</p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+                <!-- Product 1 - Burger -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Burger">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">নতুন</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">চিজি বার্গার</h4>
+                            <p class="product-price">₹250 <span>₹350</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.৫)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Pizza -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Pizza">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">স্পেশাল</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">মাশরুম পিৎজা</h4>
+                            <p class="product-price">₹450 <span>₹550</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Pasta -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Pasta">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">-২০%</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">হোয়াইট সস পাস্তা</h4>
+                            <p class="product-price">₹320 <span>₹400</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(৪.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Sushi -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Sushi">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">জাপানিজ</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">সুশি রোল</h4>
+                            <p class="product-price">₹550 <span>₹650</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.৩)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Fried Chicken -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Fried Chicken">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">ক্রিস্পি</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">ফ্রাইড চিকেন</h4>
+                            <p class="product-price">₹280 <span>₹320</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Sandwich -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Sandwich">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">হেলদি</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">গ্রিল্ড স্যান্ডউইচ</h4>
+                            <p class="product-price">₹180 <span>₹220</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(৪.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - Noodles -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Noodles">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">চাইনিজ</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">হাক্কা নুডলস</h4>
+                            <p class="product-price">₹220 <span>₹280</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.২)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 - Momo -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Momo">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">স্টিম</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">ভেজ মোমো</h4>
+                            <p class="product-price">₹150 <span>₹180</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(৩.৮)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 - Biryani -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Biryani">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">হায়দরাবাদি</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">চিকেন বিরিয়ানি</h4>
+                            <p class="product-price">₹320 <span>₹380</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 - Ice Cream -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Ice Cream">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">ডেজার্ট</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">চকলেট আইসক্রিম</h4>
+                            <p class="product-price">₹120 <span>₹150</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.৬)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 - Cake -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Cake">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">বাথডে</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">চকলেট কেক</h4>
+                            <p class="product-price">₹450 <span>₹500</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 - Coffee -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Coffee">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">হট</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">ক্যাপুচিনো</h4>
+                            <p class="product-price">₹180 <span>₹220</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.৪)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 - Juice -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Juice">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">ফ্রেশ</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">অরেঞ্জ জুস</h4>
+                            <p class="product-price">₹120 <span>₹150</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(৪.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 - Donut -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Donut">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">সুগার</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">গ্লেজড ডোনাট</h4>
+                            <p class="product-price">₹80 <span>₹100</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.২)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 - Wrap -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Wrap">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">র‍্যাপ</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">চিকেন র‍্যাপ</h4>
+                            <p class="product-price">₹220 <span>₹280</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 - Salad -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Salad">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">হেলদি</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">গ্রীক সালাদ</h4>
+                            <p class="product-price">₹180 <span>₹220</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(৩.৯)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 17 - Shawarma -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Shawarma">
+                            <div class="product-overlay">
+                                <a href="cart.html" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="favorite.html" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">আরবিয়ান</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">শাওয়ারমা</h4>
+                            <p class="product-price">₹150 <span>₹180</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(৪.৭)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 18 - French Fries -->
+                <div class="col-lg-2 col-md-4 col-sm-6 col-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="French Fries">
+                            <div class="product-overlay">
+                                <a href="#" class="btn-add-cart"><i class="fas fa-shopping-cart"></i></a>
+                                <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            </div>
+                            <span class="product-badge">ক্রিস্পি</span>
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-title">ফ্রেঞ্চ ফ্রাই</h4>
+                            <p class="product-price">₹120 <span>₹150</span></p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(৫.০)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="btn-view-more">আরও দেখুন <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Products Section End -->
+    <!-- Offer Section Start -->
+    <section class="offer-section py-5" id="offer">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="offer-title">স্পেশাল অফার গুলো</h2>
+                    <p class="offer-subtitle">সীমিত সময়ের জন্য ছাড়! আজই অর্ডার করুন</p>
+                </div>
+            </div>
+
+            <!-- Offer Cards Grid -->
+            <div class="row g-4">
+                <!-- Offer 1 - Burger Combo - 50% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card">
+                        <div class="offer-badge">৫০% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Burger Combo">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ২৪ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">বার্গার কম্বো প্যাক</h3>
+                            <p class="offer-desc">২টি চিজি বার্গার + ফ্রেঞ্চ ফ্রাই + ২টি কোল্ড ড্রিংকস</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹৮৫০</span>
+                                <span class="discounted-price">₹৪২৫</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 75%"></div>
+                                <span class="progress-text">বাকি ২৫টি প্যাক</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 2 - Pizza - 40% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card">
+                        <div class="offer-badge">৪০% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Pizza">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ১২ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">মিডিয়াম পিৎজা (যেকোনো টপিং)</h3>
+                            <p class="offer-desc">আপনার পছন্দের যেকোনো টপিং সহ মিডিয়াম সাইজ পিৎজা</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹৫৫০</span>
+                                <span class="discounted-price">₹৩৩০</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 90%"></div>
+                                <span class="progress-text">বাকি ১০টি</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 3 - Family Pack - 60% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card featured">
+                        <div class="offer-badge">৬০% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Family Pack">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ০৬ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">ফ্যামিলি ডিনার প্যাক</h3>
+                            <p class="offer-desc">২টি বার্গার + ১টি লার্জ পিৎজা + ৪টি ড্রিংকস + ফ্রাই</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹১৫৯৯</span>
+                                <span class="discounted-price">₹৬৪০</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 40%"></div>
+                                <span class="progress-text">বাকি ১৫টি প্যাক</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 4 - Fried Chicken - 30% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card">
+                        <div class="offer-badge">৩০% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Fried Chicken">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ১৮ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">ক্রিস্পি ফ্রাইড চিকেন (৬ পিস)</h3>
+                            <p class="offer-desc">৬ পিস ক্রিস্পি ফ্রাইড চিকেন + ২টি ডিপ সস</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹৪৫০</span>
+                                <span class="discounted-price">₹৩১৫</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 60%"></div>
+                                <span class="progress-text">বাকি ২০টি প্যাক</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 5 - Sushi Combo - 45% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card">
+                        <div class="offer-badge">৪৫% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Sushi Combo">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ০৮ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">সুশি কম্বো (১২ পিস)</h3>
+                            <p class="offer-desc">১২ পিস অ্যাসোর্টেড সুশি + সয়া সস + ওয়াসাবি</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹৯৯০</span>
+                                <span class="discounted-price">₹৫৪৫</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 30%"></div>
+                                <span class="progress-text">বাকি ৮টি প্যাক</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 6 - Pasta + Garlic Bread - 35% Off -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="offer-card">
+                        <div class="offer-badge">৩৫% ছাড়</div>
+                        <div class="offer-image">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                alt="Pasta Combo">
+                            <div class="offer-timer">
+                                <i class="far fa-clock"></i> শেষ সময়: ২৪ ঘন্টা
+                            </div>
+                        </div>
+                        <div class="offer-content">
+                            <h3 class="offer-product-title">পাস্তা + গার্লিক ব্রেড</h3>
+                            <p class="offer-desc">যেকোনো পাস্তা (রেড/হোয়াইট সস) + ৪ পিস গার্লিক ব্রেড</p>
+                            <div class="offer-price-info">
+                                <span class="original-price">₹৫২০</span>
+                                <span class="discounted-price">₹৩৩৮</span>
+                            </div>
+                            <div class="offer-progress">
+                                <div class="progress-bar-offer" style="width: 55%"></div>
+                                <span class="progress-text">বাকি ১৮টি</span>
+                            </div>
+                            <a href="#" class="offer-btn">অর্ডার করুন</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Offers Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="view-all-offers">সব অফার দেখুন <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Offer Section End -->
+    <!-- Fast Delivery Section Start -->
+    <section class="fast-delivery">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="fast-delivery-title">
+                        <i class="fas fa-bolt"></i> ফাস্ট ডেলিভারি
+                    </h2>
+                    <p class="fast-delivery-subtitle">৩০ মিনিটের মধ্যে ডেলিভারি নিশ্চিত</p>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="row g-4">
+                <!-- Card 1 - Fries & More -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="restaurant-card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&auto=format"
+                                alt="ফ্রাইস অ্যান্ড মোর">
+                            <div class="offer-tag">১০% ছাড় ২৪৯টাকায়</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="resto-name">ফ্রাইস অ্যান্ড মোর – গুলশান</h3>
+                            <div class="rating-box">
+                                <span class="stars">⭐ ৩.৯</span>
+                                <span class="review">(৫০০০+)</span>
+                            </div>
+                            <div class="meta-info">
+                                <span class="time">⏱️ ২০-৪৫ মিনিট</span>
+                                <span class="category">ফাস্ট ফুড</span>
+                                <span class="price-match">✅ প্রাইস ম্যাচ</span>
+                            </div>
+                            <div class="saver-badge">সেভার থেকে ৪১টাকা</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Kacchi Bhai -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="restaurant-card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500&auto=format"
+                                alt="কাচ্চি ভাই">
+                            <div class="offer-tag">১৫০ টাকা ছাড় ৪০০+</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="resto-name">কাচ্চি ভাই – গুলশান</h3>
+                            <div class="rating-box">
+                                <span class="stars">⭐ ৪.৮</span>
+                                <span class="review">(৩০০০০+)</span>
+                            </div>
+                            <div class="meta-info">
+                                <span class="time">⏱️ ১০-৩৫ মিনিট</span>
+                                <span class="category">বিরিয়ানি</span>
+                                <span class="price-match">✅ প্রাইস ম্যাচ</span>
+                            </div>
+                            <div class="saver-badge">সেভার থেকে ৩১টাকা</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Burger Xpress -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="restaurant-card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500&auto=format"
+                                alt="বার্গার এক্সপ্রেস">
+                            <div class="offer-tag">১৫০ টাকা ছাড় ৪০০+</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="resto-name">বার্গার এক্সপ্রেস</h3>
+                            <div class="rating-box">
+                                <span class="stars">⭐ ৪.৯</span>
+                                <span class="review">(২৫০০০+)</span>
+                            </div>
+                            <div class="meta-info">
+                                <span class="time">⏱️ ১৫-৪৫ মিনিট</span>
+                                <span class="category">বার্গার</span>
+                                <span class="price-match">✅ প্রাইস ম্যাচ</span>
+                            </div>
+                            <div class="saver-badge">সেভার থেকে ৩১টাকা</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Al Ar -->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                    <div class="restaurant-card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&auto=format"
+                                alt="আল আর">
+                            <div class="offer-tag">১৫০ টাকা ছাড়</div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="resto-name">আল আর – গুলশান</h3>
+                            <div class="rating-box">
+                                <span class="stars">⭐ ৪.৫</span>
+                                <span class="review">(১৫০০০+)</span>
+                            </div>
+                            <div class="meta-info">
+                                <span class="time">⏱️ ২৫-৫০ মিনিট</span>
+                                <span class="category">আরবিয়ান</span>
+                                <span class="price-match">✅ প্রাইস ম্যাচ</span>
+                            </div>
+                            <div class="saver-badge">সেভার থেকে ৪১টাকা</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="btn-view-all">আরও দেখুন <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Fast Delivery Section End -->
+    <!-- App Promo Section Start -->
+    <section class="app-promo-section py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <!-- Left Content -->
+                <div class="col-lg-7 col-md-6 col-12">
+                    <div class="promo-content">
+                        <div class="promo-badge mb-3">
+                            <span class="badge px-3 py-2 rounded-pill">
+                                <i class="fas fa-star me-1"></i> Exclusive অ্যাপ অফার
+                            </span>
+                        </div>
+
+                        <h2 class="promo-title fw-bold mb-3">
+                            মোবাইল অ্যাপে আনলক করুন <br>Exclusive ডিলস
+                        </h2>
+
+                        <p class="promo-text mb-4">
+                            একজনের জন্য খাবার, ফাস্ট চেকআউট, খাবার ও মুদির ডিল: সবই পাবেন TastyBites অ্যাপে
+                        </p>
+
+                        <!-- App Store Buttons -->
+                        <div class="app-buttons d-flex flex-wrap gap-3">
+                            <a href="#" class="app-store-btn">
+                                <i class="fab fa-apple"></i>
+                                <div class="btn-text">
+                                    <small>ডাউনলোড করুন</small>
+                                    <strong>অ্যাপ স্টোর</strong>
+                                </div>
+                            </a>
+
+                            <a href="#" class="play-store-btn">
+                                <i class="fab fa-google-play"></i>
+                                <div class="btn-text">
+                                    <small>ডাউনলোড করুন</small>
+                                    <strong>গুগল প্লে</strong>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Rating Badge -->
+                        <div class="rating-badge mt-4 d-flex align-items-center gap-3">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count fw-semibold">৪.৮ (১০ হাজার+ রিভিউ)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image with QR Code -->
+                <div class="col-lg-5 col-md-6 col-12">
+                    <div class="promo-image text-center position-relative">
+                        <!-- Main App Image -->
+                        <img src="image/well-done-steak-homemade-potatoes.jpg" alt="TastyBites অ্যাপ"
+                            class="img-fluid rounded-4 shadow-lg">
+
+                        <!-- QR Code Scanner Card -->
+                        <div class="qr-scanner-card bg-white p-3 rounded-4 shadow-lg">
+                            <div class="d-flex align-items-center gap-3">
+                                <!-- QR Code Image -->
+                                <div class="qr-code-wrapper">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://tastybites.com/app"
+                                        alt="QR Code" class="qr-code-img">
+                                </div>
+
+                                <!-- QR Text -->
+                                <div class="qr-text">
+                                    <h6 class="fw-bold mb-1" style="color: #FF6B6B;">স্ক্যান করুন</h6>
+                                    <p class="small text-muted mb-2">অ্যাপ ডাউনলোড করতে</p>
+                                    <div class="scan-animation">
+                                        <i class="fas fa-camera me-1" style="color: #FF6B6B;"></i>
+                                        <small>ক্যামেরা দিয়ে স্ক্যান করুন</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Scanner Line Animation -->
+                            <div class="scanner-line"></div>
+                        </div>
+
+                        <!-- Floating Download Link (মোবাইলের জন্য) -->
+                        <a href="https://www.tastybites.com/account/login"
+                            class="download-link d-md-none mt-3 d-inline-block">
+                            <i class="fas fa-download me-2"></i>ক্লিক করে ডাউনলোড করুন
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- App Promo Section End -->
+    <!-- Best Selling Section Start -->
+    <section class="best-selling-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="best-selling-title">
+                        <i class="fas fa-crown me-2" style="color: #FFD700;"></i>
+                        বেস্ট সেলিং আইটেম
+                    </h2>
+                    <p class="best-selling-subtitle">আমাদের সবচেয়ে পছন্দের খাবারগুলি</p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+                <!-- Product 1 - Burger -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">বেস্ট সেলার</span>
+                            <span class="badge-rating">⭐ ৪.৯</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&auto=format"
+                                alt="বার্গার">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিজি বার্গার</h3>
+                            <p class="product-price">₹২৫০ <span>₹৩৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৫০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৯ (২কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Pizza -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">হট কেক</span>
+                            <span class="badge-rating">⭐ ৪.৮</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&auto=format"
+                                alt="পিৎজা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">মাশরুম পিৎজা</h3>
+                            <p class="product-price">₹৪৫০ <span>₹৫৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৩০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৮ (১.৫কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Fried Chicken -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">ক্রিস্পি</span>
+                            <span class="badge-rating">⭐ ৪.৭</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&auto=format"
+                                alt="ফ্রাইড চিকেন">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ফ্রাইড চিকেন</h3>
+                            <p class="product-price">₹২৮০ <span>₹৩২০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">২০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৭ (১কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Biryani -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">বেস্ট সেলার</span>
+                            <span class="badge-rating">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=400&auto=format"
+                                alt="বিরিয়ানি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন বিরিয়ানি</h3>
+                            <p class="product-price">₹৩২০ <span>₹৩৮০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১ক+ বিক্রি</span>
+                                <span class="rating">⭐ ৫.০ (৫কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Pasta -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">স্পেশাল</span>
+                            <span class="badge-rating">⭐ ৪.৬</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&auto=format"
+                                alt="পাস্তা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">হোয়াইট সস পাস্তা</h3>
+                            <p class="product-price">₹৩২০ <span>₹৪০০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১৫০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৬ (৮০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Sushi -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">জাপানিজ</span>
+                            <span class="badge-rating">⭐ ৪.৫</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?w=400&auto=format"
+                                alt="সুশি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">সুশি রোল</h3>
+                            <p class="product-price">₹৫৫০ <span>₹৬৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৫ (৬০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - Shawarma -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">আরবিয়ান</span>
+                            <span class="badge-rating">⭐ ৪.৮</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&auto=format"
+                                alt="শাওয়ারমা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">শাওয়ারমা</h3>
+                            <p class="product-price">₹১৫০ <span>₹১৮০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৩০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৮ (২কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 - Noodles -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">চাইনিজ</span>
+                            <span class="badge-rating">⭐ ৪.৪</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&auto=format"
+                                alt="নুডলস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">হাক্কা নুডলস</h3>
+                            <p class="product-price">₹২২০ <span>₹২৮০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১২০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৪ (৫০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 - Momo -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">নেপালি</span>
+                            <span class="badge-rating">⭐ ৪.৩</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400&auto=format"
+                                alt="মোমো">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ভেজ মোমো</h3>
+                            <p class="product-price">₹১৫০ <span>₹১৮০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৮০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৩ (৩০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 - Sandwich -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">হেলদি</span>
+                            <span class="badge-rating">⭐ ৪.২</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&auto=format"
+                                alt="স্যান্ডউইচ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্রিল্ড স্যান্ডউইচ</h3>
+                            <p class="product-price">₹১৮০ <span>₹২২০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১৫০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.২ (৭০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 - Ice Cream -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">ডেজার্ট</span>
+                            <span class="badge-rating">⭐ ৪.৯</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&auto=format"
+                                alt="আইসক্রিম">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চকলেট আইসক্রিম</h3>
+                            <p class="product-price">₹১২০ <span>₹১৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৪০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৯ (৩কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 - Cake -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">বেস্ট সেলার</span>
+                            <span class="badge-rating">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&auto=format"
+                                alt="কেক">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চকলেট কেক</h3>
+                            <p class="product-price">₹৪৫০ <span>₹৫০০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">২০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৫.০ (১.৫কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 - Coffee -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">হট</span>
+                            <span class="badge-rating">⭐ ৪.৬</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&auto=format"
+                                alt="কফি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ক্যাপুচিনো</h3>
+                            <p class="product-price">₹১৮০ <span>₹২২০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৫০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৬ (২.৫কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 - Juice -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">ফ্রেশ</span>
+                            <span class="badge-rating">⭐ ৪.৪</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?w=400&auto=format"
+                                alt="জুস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">অরেঞ্জ জুস</h3>
+                            <p class="product-price">₹১২০ <span>₹১৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">২৫০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৪ (১কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 - Donut -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">সুগার</span>
+                            <span class="badge-rating">⭐ ৪.৫</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&auto=format"
+                                alt="ডোনাট">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্লেজড ডোনাট</h3>
+                            <p class="product-price">₹৮০ <span>₹১০০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৬০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৫ (৪কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 - Wrap -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">র‍্যাপ</span>
+                            <span class="badge-rating">⭐ ৪.৭</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&auto=format"
+                                alt="র‍্যাপ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন র‍্যাপ</h3>
+                            <p class="product-price">₹২২০ <span>₹২৮০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১৮০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৭ (৯০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 17 - Salad -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">হেলদি</span>
+                            <span class="badge-rating">⭐ ৪.৩</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&auto=format"
+                                alt="সালাদ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্রীক সালাদ</h3>
+                            <p class="product-price">₹১৮০ <span>₹২২০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">৯০+ বিক্রি</span>
+                                <span class="rating">⭐ ৪.৩ (৪০০+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 18 - French Fries -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="best-card">
+                        <div class="card-badge">
+                            <span class="badge-sales">ক্রিস্পি</span>
+                            <span class="badge-rating">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&auto=format"
+                                alt="ফ্রেঞ্চ ফ্রাই">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ফ্রেঞ্চ ফ্রাই</h3>
+                            <p class="product-price">₹১২০ <span>₹১৫০</span></p>
+                            <div class="product-meta">
+                                <span class="sold-count">১০০০+ বিক্রি</span>
+                                <span class="rating">⭐ ৫.০ (১০কে+)</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-shopping-cart me-2"></i>অর্ডার করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="view-more-btn">
+                        আরও বেস্ট সেলার দেখুন <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Best Selling Section End -->
+    <!-- Popular Section Start -->
+    <section class="popular-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="popular-title">
+                        <i class="fas fa-fire me-2" style="color: #ff6b6b;"></i>
+                        জনপ্রিয় আইটেম
+                    </h2>
+                    <p class="popular-subtitle">আমাদের সবচেয়ে জনপ্রিয় খাবারগুলি</p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+                <!-- Product 1 - Burger (Most Popular) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 পপুলার</span>
+                            <span class="rating-badge">⭐ ৪.৯</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&auto=format"
+                                alt="বার্গার">
+                            <div class="trend-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিজি বার্গার</h3>
+                            <div class="product-price">₹২৫০ <span>₹৩৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৫০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২০-৩০ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Pizza -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৮</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&auto=format"
+                                alt="পিৎজা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">মাশরুম পিৎজা</h3>
+                            <div class="product-price">₹৪৫০ <span>₹৫৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৩০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২৫-৪০ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Biryani -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 টপ রেটেড</span>
+                            <span class="rating-badge">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=400&auto=format"
+                                alt="বিরিয়ানি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন বিরিয়ানি</h3>
+                            <div class="product-price">₹৩২০ <span>₹৩৮০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১ক+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ৩০-৪৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Fried Chicken -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">🔥 হট</span>
+                            <span class="rating-badge">⭐ ৪.৭</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&auto=format"
+                                alt="ফ্রাইড চিকেন">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ফ্রাইড চিকেন</h3>
+                            <div class="product-price">₹২৮০ <span>₹৩২০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ২০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২০-৩৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Pasta -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৬</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&auto=format"
+                                alt="পাস্তা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">হোয়াইট সস পাস্তা</h3>
+                            <div class="product-price">₹৩২০ <span>₹৪০০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১৫০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২৫-৩৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Shawarma -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 পপুলার</span>
+                            <span class="rating-badge">⭐ ৪.৮</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&auto=format"
+                                alt="শাওয়ারমা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">শাওয়ারমা</h3>
+                            <div class="product-price">₹১৫০ <span>₹১৮০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৩০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১৫-২৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - Noodles -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">🔥 হট</span>
+                            <span class="rating-badge">⭐ ৪.৪</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&auto=format"
+                                alt="নুডলস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">হাক্কা নুডলস</h3>
+                            <div class="product-price">₹২২০ <span>₹২৮০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১২০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২০-৩০ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 - Momo -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৩</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400&auto=format"
+                                alt="মোমো">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ভেজ মোমো</h3>
+                            <div class="product-price">₹১৫০ <span>₹১৮০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৮০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১৫-২৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 - Sandwich -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 পপুলার</span>
+                            <span class="rating-badge">⭐ ৪.২</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&auto=format"
+                                alt="স্যান্ডউইচ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্রিল্ড স্যান্ডউইচ</h3>
+                            <div class="product-price">₹১৮০ <span>₹২২০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১৫০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১৫-২০ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 - Ice Cream -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">🔥 হট</span>
+                            <span class="rating-badge">⭐ ৪.৯</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&auto=format"
+                                alt="আইসক্রিম">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চকলেট আইসক্রিম</h3>
+                            <div class="product-price">₹১২০ <span>₹১৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৪০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 - Cake -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 টপ রেটেড</span>
+                            <span class="rating-badge">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&auto=format"
+                                alt="কেক">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চকলেট কেক</h3>
+                            <div class="product-price">₹৪৫০ <span>₹৫০০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ২০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২৫-৩৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 - Coffee -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৬</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&auto=format"
+                                alt="কফি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ক্যাপুচিনো</h3>
+                            <div class="product-price">₹১৮০ <span>₹২২০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৫০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 - Juice -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 পপুলার</span>
+                            <span class="rating-badge">⭐ ৪.৪</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?w=400&auto=format"
+                                alt="জুস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">অরেঞ্জ জুস</h3>
+                            <div class="product-price">₹১২০ <span>₹১৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ২৫০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 - Donut -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">🔥 হট</span>
+                            <span class="rating-badge">⭐ ৪.৫</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&auto=format"
+                                alt="ডোনাট">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্লেজড ডোনাট</h3>
+                            <div class="product-price">₹৮০ <span>₹১০০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৬০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 - Wrap -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৭</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&auto=format"
+                                alt="র‍্যাপ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন র‍্যাপ</h3>
+                            <div class="product-price">₹২২০ <span>₹২৮০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১৮০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১৫-২৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 - Salad -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="popular-badge">🔥 হেলদি</span>
+                            <span class="rating-badge">⭐ ৪.৩</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&auto=format"
+                                alt="সালাদ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গ্রীক সালাদ</h3>
+                            <div class="product-price">₹১৮০ <span>₹২২০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ৯০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 17 - French Fries -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">🔥 পপুলার</span>
+                            <span class="rating-badge">⭐ ৫.০</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&auto=format"
+                                alt="ফ্রেঞ্চ ফ্রাই">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ফ্রেঞ্চ ফ্রাই</h3>
+                            <div class="product-price">₹১২০ <span>₹১৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১০০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ১০-১৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 18 - Sushi -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="popular-card">
+                        <div class="card-badges">
+                            <span class="trending-badge">📈 ট্রেন্ডিং</span>
+                            <span class="rating-badge">⭐ ৪.৫</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?w=400&auto=format"
+                                alt="সুশি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">সুশি রোল</h3>
+                            <div class="product-price">₹৫৫০ <span>₹৬৫০</span></div>
+                            <div class="product-stats">
+                                <span><i class="fas fa-shopping-cart"></i> ১০০+ বিক্রি</span>
+                                <span><i class="fas fa-clock"></i> ২৫-৩৫ মিনিট</span>
+                            </div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="view-all-popular">
+                        আরও পপুলার আইটেম দেখুন <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Popular Section End -->
+    <!-- New Arrivals Section Start -->
+    <section class="new-arrivals-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="new-title">
+                        <i class="fas fa-star me-2" style="color: #ffd700;"></i>
+                        নতুন আইটেম
+                    </h2>
+                    <p class="new-subtitle">এই সপ্তাহের নতুন খাবারগুলি</p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+                <!-- Product 1 - Smash Burger (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">১৩ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="image/pexels-pedrofurtadoo-30500742.jpg"
+                                alt="স্ম্যাশ বার্গার">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">স্ম্যাশ বার্গার</h3>
+                            <p class="product-desc">ডাবল মিট, স্পেশাল সস</p>
+                            <div class="product-price">₹২৯৯ <span>₹৩৯৯</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Pepperoni Pizza (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">১২ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop&auto=format"
+                                alt="পেপারনি পিৎজা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">পেপারনি পিৎজা</h3>
+                            <p class="product-desc">এক্সট্রা চিজ, স্পাইসি</p>
+                            <div class="product-price">₹৪৯৯ <span>₹৫৯৯</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Chicken Biryani (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">১১ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop&auto=format"
+                                alt="চিকেন বিরিয়ানি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">হায়দরাবাদি বিরিয়ানি</h3>
+                            <p class="product-desc">আস্ত মুরগি, মশলাদার</p>
+                            <div class="product-price">₹৩৫০ <span>₹৪৫০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Crispy Chicken (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">১০ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="image/chiken.jpg"
+                                alt="ক্রিস্পি চিকেন">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ক্রিস্পি চিকেন</h3>
+                            <p class="product-desc">৮ পিস, ডিপ সস সহ</p>
+                            <div class="product-price">₹৩২০ <span>₹৪০০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Alfredo Pasta (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৯ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="image/pexels-nikki-awal-796695619-28936956.jpg"
+                                alt="আলফ্রেডো পাস্তা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">আলফ্রেডো পাস্তা</h3>
+                            <p class="product-desc">ক্রিমি চিজ, মাশরুম</p>
+                            <div class="product-price">₹৩৪০ <span>₹৪২০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Chicken Shawarma (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৮ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1606755456206-b25206cde27e?w=400&h=300&fit=crop&auto=format"
+                                alt="চিকেন শাওয়ারমা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন শাওয়ারমা</h3>
+                            <p class="product-desc">গার্লিক সস, ফ্রাই সহ</p>
+                            <div class="product-price">₹১৮০ <span>₹২২০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - Pad Thai Noodles (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৭ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=400&h=300&fit=crop&auto=format"
+                                alt="প্যাড থাই নুডলস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">প্যাড থাই নুডলস</h3>
+                            <p class="product-desc">থাই স্পেশাল</p>
+                            <div class="product-price">₹২৬০ <span>₹৩২০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 - Veg Momo (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৬ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=400&h=300&fit=crop&auto=format"
+                                alt="ভেজ মোমো">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">পান ফ্রাইড মোমো</h3>
+                            <p class="product-desc">৮ পিস, সস সহ</p>
+                            <div class="product-price">₹১৬০ <span>₹২০০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 - Club Sandwich (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৫ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400&h=300&fit=crop&auto=format"
+                                alt="ক্লাব স্যান্ডউইচ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ক্লাব স্যান্ডউইচ</h3>
+                            <p class="product-desc">গ্রিল্ড চিকেন, লেটুস</p>
+                            <div class="product-price">₹২১০ <span>₹২৬০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 - Belgian Waffle (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৪ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400&h=300&fit=crop&auto=format"
+                                alt="ওয়াফেল">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">বেলজিয়ান ওয়াফেল</h3>
+                            <p class="product-desc">চকলেট সিরাপ, আইসক্রিম</p>
+                            <div class="product-price">₹১৯০ <span>₹২৫০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 - Red Velvet Cake (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">৩ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=400&h=300&fit=crop&auto=format"
+                                alt="রেড ভেলভেট কেক">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">রেড ভেলভেট কেক</h3>
+                            <p class="product-desc">ক্রিম চিজ ফ্রস্টিং</p>
+                            <div class="product-price">₹৪২০ <span>₹৫০০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 - Iced Caramel Latte (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop&auto=format"
+                                alt="আইসড কফি">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">আইসড ক্যারামেল লাটে</h3>
+                            <p class="product-desc">হুইপড ক্রিম</p>
+                            <div class="product-price">₹১৯০ <span>₹২৪০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 - Fresh Lime Soda (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">১ মার্চ</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="image/pexels-shameel-mukkath-3421394-10986582.jpg"
+                                alt="লেমন সোডা">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">ফ্রেশ লাইম সোডা</h3>
+                            <p class="product-desc">পুদিনা, লেবু</p>
+                            <div class="product-price">₹৯০ <span>₹১৩০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 - Chocolate Donut (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২৮ ফেব্রুয়ারি</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=300&fit=crop&auto=format"
+                                alt="চকলেট ডোনাট">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চকলেট ডোনাট</h3>
+                            <p class="product-desc">স্প্রিংকলস সহ</p>
+                            <div class="product-price">₹৯০ <span>₹১২০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 - Chicken Wrap (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২৭ ফেব্রুয়ারি</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&h=300&fit=crop&auto=format"
+                                alt="চিকেন র‍্যাপ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">চিকেন র‍্যাপ</h3>
+                            <p class="product-desc">মেয়ো, লেটুস, চিজ</p>
+                            <div class="product-price">₹২২০ <span>₹২৮০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 - Caesar Salad (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২৬ ফেব্রুয়ারি</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=400&h=300&fit=crop&auto=format"
+                                alt="সিজার সালাদ">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">সিজার সালাদ</h3>
+                            <p class="product-desc">চিকেন, ক্রাউটন</p>
+                            <div class="product-price">₹২২০ <span>₹২৮০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 17 - Garlic Bread (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২৫ ফেব্রুয়ারি</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="image/bred.jpg"
+                                alt="গার্লিক ব্রেড">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">গার্লিক ব্রেড</h3>
+                            <p class="product-desc">চিজ টপিং</p>
+                            <div class="product-price">₹১৩০ <span>₹১৭০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 18 - Onion Rings (New) -->
+                <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+                    <div class="new-card">
+                        <div class="card-badges">
+                            <span class="new-badge">✨ নতুন</span>
+                            <span class="date-badge">২৪ ফেব্রুয়ারি</span>
+                        </div>
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=400&h=300&fit=crop&auto=format"
+                                alt="অনিয়ন রিংস">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="product-name">অনিয়ন রিংস</h3>
+                            <p class="product-desc">ক্রিস্পি, ডিপ সস</p>
+                            <div class="product-price">₹১৪০ <span>₹১৮০</span></div>
+                            <button class="order-btn">অর্ডার করুন</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="view-all-new">
+                        আরও নতুন আইটেম দেখুন <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- New Arrivals Section End -->
+    <!-- Footer Section Start -->
+    <footer class="footer-section">
+        <!-- Newsletter Section -->
+        <div class="newsletter-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-md-10">
+                        <div class="newsletter-wrapper">
+                            <h3 class="newsletter-title">আমাদের নিউজলেটার সাবস্ক্রাইব করুন</h3>
+                            <p class="newsletter-text">সাপ্তাহিক অফার, নতুন মেনু আপডেট এবং Exclusiv ডিল পেতে
+                                সাবস্ক্রাইব করুন</p>
+                            <form class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="আপনার ইমেইল ঠিকানা" required>
+                                </div>
+                                <div>
+                                    <button class="btn-subscribe" type="submit">সাবস্ক্রাইব</button>
+                                </div>
+                                <div class="form-check text-start mt-3">
+                                    <input class="form-check-input" type="checkbox" id="privacyCheck">
+                                    <label class="form-check-label" for="privacyCheck">
+                                        আমি <a href="#">প্রাইভেসি পলিসি</a> এবং <a href="#">টার্মস অ্যান্ড কন্ডিশনস</a>
+                                        পড়েছি এবং মেনে নিচ্ছি
+                                    </label>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer -->
+        <div class="main-footer">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- About Column -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <i class="fas fa-utensils"></i>
+                                <span>TastyBites</span>
+                            </div>
+                            <p class="footer-about">TastyBites নিয়ে এসেছে খাবারের নতুন স্বাদ। আমরা পরিবেশন করি তাজা,
+                                স্বাস্থ্যকর এবং সুস্বাদু খাবার যা আপনার মুখে জল এনে দেবে। আমাদের লক্ষ্য হল আপনাকে সেরা
+                                ডাইনিং এক্সপেরিয়েন্স দেওয়া।</p>
+
+                            <!-- Social Media Links -->
+                            <div class="social-links">
+                                <h4 class="social-title">সোশ্যাল মিডিয়ায় আমাদের সাথে থাকুন</h4>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                                    <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- App Download Buttons -->
+                            <div class="app-download mt-4">
+                                <h4 class="app-title">অ্যাপ ডাউনলোড করুন</h4>
+                                <div class="app-buttons">
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-google-play"></i>
+                                        <div class="btn-text">
+                                            <span>GET IT ON</span>
+                                            <strong>Google Play</strong>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-apple"></i>
+                                        <div class="btn-text">
+                                            <span>Download on the</span>
+                                            <strong>App Store</strong>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links Column -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h3 class="widget-title">দ্রুত লিংক</h3>
+                            <ul class="footer-links">
+                                <li><a href="index.html"><i class="fas fa-chevron-right"></i> হোম</a></li>
+                                <li><a href="menu.html"><i class="fas fa-chevron-right"></i> মেনু</a></li>
+                                <li><a href="recipe.html"><i class="fas fa-chevron-right"></i> রেসিপি</a></li>
+                                <li><a href="blog.html"><i class="fas fa-chevron-right"></i> ব্লগ</a></li>
+                                <li><a href="contact.html"><i class="fas fa-chevron-right"></i> কন্টাক্ট</a></li>
+                                <li><a href="about us.html"><i class="fas fa-chevron-right"></i> আমাদের সম্পর্কে</a>
+                                </li>
+                                <li><a href="#offer"><i class="fas fa-chevron-right"></i> অফার</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Categories Column -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h3 class="widget-title">ক্যাটাগরি</h3>
+                            <ul class="footer-links">
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> বার্গার</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> পিজ্জা</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> পাস্তা</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> সুশি</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> ফ্রাইড চিকেন</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> ডেজার্ট</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> ড্রিংকস</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> কম্বো প্যাক</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Info Column -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <h3 class="widget-title">যোগাযোগ</h3>
+
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <div class="icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="text">
+                                        <h4>ঠিকানা</h4>
+                                        <p>১২৩, গুলশান অ্যাভিনিউ, ঢাকা-১২১২, বাংলাদেশ</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div class="text">
+                                        <h4>ফোন</h4>
+                                        <p>+৮৮০ ১৭১২-৩৪৫৬৭৮</p>
+                                        <p>+৮৮০ ১৯৮৭-৬৫৪৩২১</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="text">
+                                        <h4>ইমেইল</h4>
+                                        <p>info@tastybites.com</p>
+                                        <p>support@tastybites.com</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="text">
+                                        <h4>খোলার সময়</h4>
+                                        <p>সকাল ১০টা - রাত ১০টা (সপ্তাহের ৭ দিন)</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="payment-methods mt-4">
+                                <h4 class="payment-title">পেমেন্ট গ্রহণ করি</h4>
+                                <div class="payment-icons">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                    <i class="fab fa-cc-paypal"></i>
+                                    <i class="fab fa-cc-discover"></i>
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="footer-divider">
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="copyright">
+                            <p>&copy; ২০২৪ TastyBites. সমস্ত অধিকার সংরক্ষিত। ডিজাইন ও ডেভেলপ করেছেন <a
+                                    href="https://somor-sarkar-007.github.io/SOMOR-PORTFOLIO/">SOMOR SARKAR</a></p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-bottom-links">
+                            <a href="#">প্রাইভেসি পলিসি</a>
+                            <a href="#">টার্মস অ্যান্ড কন্ডিশনস</a>
+                            <a href="#">রিফান্ড পলিসি</a>
+                            <a href="#">সাইটম্যাপ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button id="backToTop" class="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
